@@ -9,6 +9,7 @@
 
     <application
         android:label="چشمای خدا"
+        android:icon="@mipmap/ic_launcher"
         android:allowBackup="false"
         android:theme="@android:style/Theme.DeviceDefault.Light">
 
